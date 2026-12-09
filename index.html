@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>🇨🇦 부부 채팅 가계부</title>
+  <title>부부 채팅 가계부</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
@@ -24,6 +24,7 @@
           <p id="syncStatus" class="text-[11px] text-amber-600 font-medium">● URL 확인 필요</p>
         </div>
       </div>
+
       <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-full">
         <button onclick="setUser('아내')" id="btnWife" class="px-2.5 py-1 rounded-full text-xs font-bold transition">👩 은정</button>
         <button onclick="setUser('남편')" id="btnHusband" class="px-2.5 py-1 rounded-full text-xs font-bold transition">👨 휘건</button>
@@ -33,7 +34,7 @@
     <!-- 탭 전환 -->
     <div class="grid grid-cols-2 mt-3 border-t border-slate-100 pt-2 text-xs font-bold">
       <button onclick="switchTab('chat')" id="tabChat" class="py-1.5 text-emerald-700 border-b-2 border-emerald-700">💬 부부 채팅 입력</button>
-      <button onclick="switchTab('calendar')" id="tabCalendar" class="py-1.5 text-slate-400">📅 달력 & 요약 <span id="todayBadge" class="text-rose-500 ml-1 tabular-nums">$0</span></button>
+      <button onclick="switchTab('calendar')" id="tabCalendar" class="py-1.5 text-slate-400">📅 달력 &amp; 요약 <span id="todayBadge" class="text-rose-500 ml-1 tabular-nums">$0</span></button>
     </div>
   </header>
 
@@ -44,77 +45,85 @@
         <div class="font-bold text-slate-800">🍁 캐나다 부부 공유 가계부에 오신 걸 환영해요!</div>
         <p class="leading-relaxed">날짜와 금액을 함께 적으면 해당 날짜 달력에 자동으로 기록됩니다. 말풍선의 ✕ 버튼으로 바로 삭제할 수 있어요.</p>
         <div class="bg-slate-50 rounded-xl p-2.5 text-[11px] text-slate-500 space-y-1">
-          <div>• "12월 5일 코스트코 장보기 145.50불 신용카드"</div>
-          <div>• "12/3 팀홀튼 커피 6.80 데빗" (또는 "3일 커피 6.80")</div>
-          <div>• "LOC 상환 1000불" / "+수입 3500불 급여"</div>
+          <div>• "12월 5일 코스트코 장보기 145.50 💳신용카드"</div>
+          <div>• "12/5 팀홀튼 커피 6.80  debit" (또는 "어제 커피 6.80")</div>
+          <div>• "LOC 상환 1000불" / "+수입 3500 급여"</div>
         </div>
       </div>
     </div>
 
     <!-- 빠른 추가 태그 & 입력창 -->
     <div class="bg-white border-t border-slate-200 p-2.5 sticky bottom-0 space-y-2">
-      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar text-[11px]">
-        <span class="text-slate-400 shrink-0">빠른추가:</span>
-        <button type="button" onclick="quickFill('장보기 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">🛒 장보기</button>
-        <button type="button" onclick="quickFill('커피/외식 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">☕ 커피/외식</button>
-        <button type="button" onclick="quickFill('주유/충전 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">⛽ 주유</button>
-        <button type="button" onclick="quickFill('LOC 상환 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">🏦 LOC상환</button>
-        <button type="button" onclick="appendText(' 신용카드')" class="shrink-0 bg-amber-50 text-amber-700 border border-amber-200 px-2.5 py-1 rounded-full">💳 신용카드</button>
-        <button type="button" onclick="appendText(' 데빗')" class="shrink-0 bg-blue-50 text-blue-700 border border-blue-200 px-2.5 py-1 rounded-full">💵 데빗</button>
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+        <span class="text-[11px] text-slate-400 shrink-0">빠른추가:</span>
+        <button type="button" onclick="quickInsert('💳신용카드 ')" class="shrink-0 text-[11px] bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-full font-medium">💳 신용카드</button>
+        <button type="button" onclick="quickInsert('💳체크카드 ')" class="shrink-0 text-[11px] bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-full font-medium">💳 체크카드</button>
+        <button type="button" onclick="quickInsert('현금 ')" class="shrink-0 text-[11px] bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-full font-medium">💵 현금</button>
+        <button type="button" onclick="quickInsert('+수입 ')" class="shrink-0 text-[11px] bg-emerald-50 hover:bg-emerald-100 text-emerald-700 px-2.5 py-1 rounded-full font-medium">+ 수입</button>
       </div>
-      <form onsubmit="handleSend(event)" class="flex gap-2">
-        <input id="chatInput" type="text" placeholder="예: 코스트코 장보기 124.50불 신용카드"
-          class="flex-1 bg-slate-100 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
-        <button type="submit" class="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold px-4 py-2.5 rounded-xl active:scale-95 transition">전송</button>
+
+      <form onsubmit="handleSend(event)" class="flex items-center gap-2">
+        <input
+          id="msgInput"
+          type="text"
+          autocomplete="off"
+          placeholder="예: 12/8 세이브온푸드 42.30 💳신용카드"
+          class="flex-1 bg-slate-100 border border-slate-200 rounded-full px-4 py-2.5 text-sm focus:outline-none focus:border-emerald-600 focus:bg-white"
+        />
+        <button
+          type="submit"
+          class="bg-emerald-700 hover:bg-emerald-800 active:scale-95 text-white font-bold text-xs px-4 py-2.5 rounded-full shadow-sm transition shrink-0"
+        >
+          전송
+        </button>
       </form>
     </div>
   </main>
 
   <!-- 달력 & 요약 화면 -->
   <section id="viewCalendar" class="hidden flex-1 overflow-y-auto p-3.5 space-y-3">
-    <!-- 월간 요약 -->
-    <div class="grid grid-cols-3 gap-2 text-center">
-      <div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm">
-        <div class="text-[10px] text-slate-400">이달 총 지출</div>
-        <div id="sumExpense" class="text-sm font-bold text-rose-600 tabular-nums mt-0.5">$0.00</div>
+    <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm space-y-3">
+      <div class="flex items-center justify-between">
+        <button type="button" onclick="changeMonth(-1)" class="px-2.5 py-1 rounded-lg bg-slate-100 text-xs font-bold">◀ 이전달</button>
+        <h2 id="monthTitle" class="text-sm font-bold text-slate-900 tabular-nums"></h2>
+        <button type="button" onclick="changeMonth(1)" class="px-2.5 py-1 rounded-lg bg-slate-100 text-xs font-bold">다음달 ▶</button>
       </div>
-      <div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm">
-        <div class="text-[10px] text-slate-400">신용카드 사용</div>
-        <div id="sumCredit" class="text-sm font-bold text-amber-600 tabular-nums mt-0.5">$0.00</div>
+
+      <div class="grid grid-cols-2 gap-2 text-center">
+        <div class="bg-rose-50 rounded-xl p-2.5">
+          <div class="text-[11px] text-rose-600 font-medium">이번 달 지출</div>
+          <div id="monthExpense" class="text-sm font-bold text-rose-700 tabular-nums mt-0.5">$0.00</div>
+        </div>
+        <div class="bg-emerald-50 rounded-xl p-2.5">
+          <div class="text-[11px] text-emerald-600 font-medium">이번 달 수입</div>
+          <div id="monthIncome" class="text-sm font-bold text-emerald-700 tabular-nums mt-0.5">$0.00</div>
+        </div>
       </div>
-      <div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm">
-        <div class="text-[10px] text-slate-400">LOC 상환</div>
-        <div id="sumLoc" class="text-sm font-bold text-emerald-600 tabular-nums mt-0.5">$0.00</div>
+
+      <div class="grid grid-cols-7 text-center text-[11px] font-bold text-slate-400 pt-1">
+        <div class="text-rose-500">일</div>
+        <div>월</div>
+        <div>화</div>
+        <div>수</div>
+        <div>목</div>
+        <div>금</div>
+        <div class="text-blue-500">토</div>
       </div>
+      <div id="calendarGrid" class="grid grid-cols-7 gap-1 text-center text-xs"></div>
     </div>
 
-    <!-- 달력 -->
-    <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
-      <div class="flex items-center justify-between mb-3">
-        <button onclick="changeMonth(-1)" class="px-2.5 py-1 bg-slate-100 rounded-lg text-xs font-bold">◀</button>
-        <h2 id="calTitle" class="text-sm font-bold text-slate-800">2026년 12월</h2>
-        <button onclick="changeMonth(1)" class="px-2.5 py-1 bg-slate-100 rounded-lg text-xs font-bold">▶</button>
-      </div>
-      <div class="grid grid-cols-7 text-center text-[11px] font-bold text-slate-400 mb-1.5">
-        <div class="text-rose-500">일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div class="text-blue-500">토</div>
-      </div>
-      <div id="calGrid" class="grid grid-cols-7 gap-1 text-center"></div>
-    </div>
-
-    <!-- 선택일 상세 내역 -->
     <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
       <div class="flex items-center justify-between mb-2">
         <h3 id="selectedDateTitle" class="text-xs font-bold text-slate-700">상세 내역</h3>
-        <button onclick="fetchFromSheet()" class="text-[11px] text-emerald-700 font-bold">🔄 새로고침</button>
+        <button type="button" onclick="fetchFromSheet()" class="text-[11px] text-emerald-700 font-bold">↻ 새로고침</button>
       </div>
       <div id="dayDetailList" class="space-y-2 text-xs"></div>
     </div>
   </section>
 
   <script>
-    // ▼ 1단계에서 복사한 구글 Apps Script 웹 앱 URL을 아래 따옴표 안에 붙여넣으세요!
-    const SCRIPT_URL = ""https://script.google.com/macros/s/AKfycbyzw7eh64lDeZuPNvGbecFn3L6vx0AXPhLzXDGFfDw5zHAJ-Hdn6rkRJOFnPqr1oI-E7A/exec"
-";
+    // ▼ 1단계에서 복사한 구글 Apps Script 웹 앱 URL을 아래 따옴표 안에 한 줄로 붙여넣으세요!
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyzw7eh64lDeZuPNvGbecFn3L6vx0AXPhLzXDGFfDw5zHAJ-Hdn6rkRJOFnPqr1oI-E7A/exec";
 
     let currentUser = localStorage.getItem('budget_user') || '아내';
     let items = JSON.parse(localStorage.getItem('budget_items') || '[]');
@@ -125,333 +134,338 @@
       return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     }
 
-    // 시트나 입력에서 온 날짜를 항상 YYYY-MM-DD 형식으로 통일
     function normalizeDateStr(val) {
       if (!val) return toDateStr(new Date());
       const str = String(val).trim();
-      const m = str.match(/^(\d{4})[-./](\d{1,2})[-./](\d{1,2})/);
-      if (m) {
-        return `${m[1]}-${String(Number(m[2])).padStart(2, '0')}-${String(Number(m[3])).padStart(2, '0')}`;
+      const match = str.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+      if (match) {
+        return `${match[1]}-${String(match[2]).padStart(2, '0')}-${String(match[3]).padStart(2, '0')}`;
       }
-      const d = new Date(str);
-      if (!isNaN(d.getTime())) return toDateStr(d);
-      return str;
+      const parsed = new Date(str);
+      if (!isNaN(parsed.getTime())) return toDateStr(parsed);
+      return toDateStr(new Date());
     }
 
-    function normalizeAmount(val) {
-      const n = parseFloat(String(val ?? 0).replace(/[^0-9.-]/g, ''));
-      return isNaN(n) ? 0 : n;
+    function parseDateFromText(text) {
+      const now = new Date();
+      if (/오늘|today/i.test(text)) return toDateStr(now);
+      if (/어제|yesterday/i.test(text)) {
+        const y = new Date(now);
+        y.setDate(y.getDate() - 1);
+        return toDateStr(y);
+      }
+      if (/그제/i.test(text)) {
+        const d2 = new Date(now);
+        d2.setDate(d2.getDate() - 2);
+        return toDateStr(d2);
+      }
+      const m1 = text.match(/(\d{4})[./-](\d{1,2})[./-](\d{1,2})/);
+      if (m1) {
+        return `${m1[1]}-${String(m1[2]).padStart(2, '0')}-${String(m1[3]).padStart(2, '0')}`;
+      }
+      const m2 = text.match(/(\d{1,2})\s*월\s*(\d{1,2})\s*일/) || text.match(/(?:^|\s)(\d{1,2})\/(\d{1,2})(?:\s|$)/);
+      if (m2) {
+        const month = String(m2[1]).padStart(2, '0');
+        const day = String(m2[2]).padStart(2, '0');
+        return `${now.getFullYear()}-${month}-${day}`;
+      }
+      return toDateStr(now);
     }
 
-    function setUser(role) {
-      currentUser = role;
-      localStorage.setItem('budget_user', role);
-      updateUserUI();
-      renderChat();
+    function detectCategory(text, isIncome) {
+      if (isIncome) return '수입';
+      if (/코스트코|costco|세이브온|save-?on|월마트|walmart|홀푸드|whole foods|장보기|마트|식료품/i.test(text)) return '식비/장보기';
+      if (/커피|카페|팀홀튼|tims|starbucks|밥|식당|치킨|피자|점심|저녁|아침|외식/i.test(text)) return '외식/카페';
+      if (/주유|기름|가스|전기|수도|인터넷|폰|통신|주차|통행료|교통|버스|스카이트레인/i.test(text)) return '교통/공과금';
+      if (/LOC|상환|대출|모기지|렌트|관리비|콘도/i.test(text)) return '주거/금융';
+      if (/병원|약국|치과|필라테스|운동|미용|화장품|샴푸/i.test(text)) return '건강/생활';
+      return '기타지출';
     }
 
-    function updateUserUI() {
-      const w = document.getElementById('btnWife');
-      const h = document.getElementById('btnHusband');
-      w.className = currentUser === '아내'
-        ? 'px-2.5 py-1 rounded-full text-xs font-bold bg-rose-500 text-white shadow-sm'
-        : 'px-2.5 py-1 rounded-full text-xs font-bold text-slate-500';
-      h.className = currentUser === '남편'
-        ? 'px-2.5 py-1 rounded-full text-xs font-bold bg-blue-600 text-white shadow-sm'
-        : 'px-2.5 py-1 rounded-full text-xs font-bold text-slate-500';
+    function parseMessage(rawText) {
+      const text = rawText.trim();
+      const isIncome = /^\s*\+|수입|급여|월급|보너스|입금/.test(text);
+      const amountMatch = text.match(/([0-9]+(?:,[0-9]{3})*(?:\.[0-9]{1,2})?)\s*(?:불|달러|\$|cad|원)?(?=\s|$)/i);
+      const amount = amountMatch ? parseFloat(amountMatch[1].replace(/,/g, '')) : 0;
+      const date = parseDateFromText(text);
+      const category = detectCategory(text, isIncome);
+      const payment = /신용|credit|💳신용/i.test(text) ? '신용카드' : (/체크|debit|💳체크/i.test(text) ? '체크카드' : (/현금|cash/i.test(text) ? '현금' : ''));
+      return {
+        id: String(Date.now()) + '_' + Math.random().toString(36).slice(2, 6),
+        date,
+        user: currentUser,
+        type: isIncome ? 'income' : 'expense',
+        category,
+        payment,
+        amount: isNaN(amount) ? 0 : amount,
+        memo: text,
+        createdAt: new Date().toISOString()
+      };
+    }
+
+    function setUser(user) {
+      currentUser = user;
+      localStorage.setItem('budget_user', user);
+      renderUserButtons();
+    }
+
+    function renderUserButtons() {
+      const wife = document.getElementById('btnWife');
+      const husband = document.getElementById('btnHusband');
+      if (currentUser === '아내') {
+        wife.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition bg-white text-emerald-700 shadow-sm';
+        husband.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition text-slate-500';
+      } else {
+        husband.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition bg-white text-emerald-700 shadow-sm';
+        wife.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition text-slate-500';
+      }
     }
 
     function switchTab(tab) {
-      document.getElementById('viewChat').classList.toggle('hidden', tab !== 'chat');
-      document.getElementById('viewCalendar').classList.toggle('hidden', tab !== 'calendar');
-      document.getElementById('tabChat').className = tab === 'chat'
+      const isChat = tab === 'chat';
+      document.getElementById('viewChat').classList.toggle('hidden', !isChat);
+      document.getElementById('viewCalendar').classList.toggle('hidden', isChat);
+      document.getElementById('tabChat').className = isChat
         ? 'py-1.5 text-emerald-700 border-b-2 border-emerald-700'
         : 'py-1.5 text-slate-400';
-      document.getElementById('tabCalendar').className = tab === 'calendar'
+      document.getElementById('tabCalendar').className = !isChat
         ? 'py-1.5 text-emerald-700 border-b-2 border-emerald-700'
         : 'py-1.5 text-slate-400';
-      if (tab === 'calendar') renderCalendar();
+      if (!isChat) renderCalendar();
     }
 
-    function quickFill(prefix) {
-      const inp = document.getElementById('chatInput');
-      inp.value = prefix;
-      inp.focus();
+    function quickInsert(prefix) {
+      const input = document.getElementById('msgInput');
+      input.value = prefix + input.value;
+      input.focus();
     }
 
-    function appendText(suffix) {
-      const inp = document.getElementById('chatInput');
-      inp.value = (inp.value.trim() + suffix).trim();
-      inp.focus();
-    }
-
-    function extractDateAndCleanText(rawText) {
-      const now = new Date();
-      let targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-      let cleanText = rawText;
-
-      const ymdMatch = cleanText.match(/(20\d{2})[-./](\d{1,2})[-./](\d{1,2})/);
-      const mdKorMatch = cleanText.match(/(\d{1,2})\s*월\s*(\d{1,2})\s*일/);
-      const mdSlashMatch = cleanText.match(/(?:^|\s)(\d{1,2})[/-](\d{1,2})(?=\s|$|[가-힣])/);
-      const dOnlyMatch = cleanText.match(/(?:^|\s)(\d{1,2})\s*일/);
-
-      if (ymdMatch) {
-        targetDate = new Date(Number(ymdMatch[1]), Number(ymdMatch[2]) - 1, Number(ymdMatch[3]));
-        cleanText = cleanText.replace(ymdMatch[0], ' ');
-      } else if (mdKorMatch) {
-        targetDate = new Date(now.getFullYear(), Number(mdKorMatch[1]) - 1, Number(mdKorMatch[2]));
-        cleanText = cleanText.replace(mdKorMatch[0], ' ');
-      } else if (mdSlashMatch) {
-        targetDate = new Date(now.getFullYear(), Number(mdSlashMatch[1]) - 1, Number(mdSlashMatch[2]));
-        cleanText = cleanText.replace(mdSlashMatch[0], ' ');
-      } else if (dOnlyMatch) {
-        targetDate = new Date(now.getFullYear(), now.getMonth(), Number(dOnlyMatch[1]));
-        cleanText = cleanText.replace(dOnlyMatch[0], ' ');
-      } else if (cleanText.includes('그제') || cleanText.includes('그저께')) {
-        targetDate.setDate(targetDate.getDate() - 2);
-        cleanText = cleanText.replace(/그저께|그제/g, ' ');
-      } else if (cleanText.includes('어제')) {
-        targetDate.setDate(targetDate.getDate() - 1);
-        cleanText = cleanText.replace(/어제/g, ' ');
-      }
-
-      return { dateStr: toDateStr(targetDate), cleanText };
-    }
-
-    function parseMessage(text) {
-      const { dateStr, cleanText } = extractDateAndCleanText(text);
-      const cleaned = cleanText.replace(/,/g, '');
-      const unitMatch = cleaned.match(/\$?\s*(\d+(\.\d+)?)\s*(?:불|달러|원)/) || cleaned.match(/\$\s*(\d+(\.\d+)?)/);
-      const fallbackMatch = cleaned.match(/(\d+(\.\d+)?)/);
-      const numMatch = unitMatch || fallbackMatch;
-
-      if (!numMatch) return null;
-      const amount = parseFloat(numMatch[1]);
-
-      const isIncome = text.includes('+수입') || text.includes('급여') || text.includes('월급') || text.includes('입금');
-      const isLoc = /loc|라인오브크레딧|상환/i.test(text);
-      const type = isIncome ? '수입' : (isLoc ? 'LOC상환' : '지출');
-
-      let method = '신용카드';
-      if (text.includes('데빗') || text.includes('체크') || text.includes('현금')) method = '데빗/현금';
-      else if (isLoc || text.includes('이체')) method = '계좌이체';
-
-      let category = '기타';
-      if (isIncome) category = '수입';
-      else if (isLoc) category = 'LOC 상환';
-      else if (/코스트코|장보기|월마트|슈퍼스토어|마트|t&t|세이브온/i.test(text)) category = '장보기';
-      else if (/커피|팀홀튼|스타벅스|식당|외식|점심|저녁|치킨|피자/i.test(text)) category = '외식/카페';
-      else if (/주유|충전|보험|icbc|리스|기름/i.test(text)) category = '차량/보험';
-      else if (/모기지|렌트|스트라타|전기|가스|하이드로|인터넷|통신/i.test(text)) category = '주거/고정비';
-
-      return { id: String(Date.now()), date: dateStr, sender: currentUser, type, category, method, amount, memo: text };
+    function saveLocal() {
+      localStorage.setItem('budget_items', JSON.stringify(items));
     }
 
     async function handleSend(e) {
       e.preventDefault();
-      const input = document.getElementById('chatInput');
-      const text = input.value.trim();
-      if (!text) return;
+      const input = document.getElementById('msgInput');
+      const raw = input.value.trim();
+      if (!raw) return;
 
-      const parsed = parseMessage(text);
-      if (!parsed) {
-        alert('금액 숫자를 포함해서 적어주세요! (예: 12월 5일 코스트코 85.50불 신용카드)');
-        return;
-      }
-
+      const entry = parseMessage(raw);
+      items.push(entry);
+      saveLocal();
       input.value = '';
-      selectedDate = parsed.date;
-      items.push(parsed);
-      localStorage.setItem('budget_items', JSON.stringify(items));
-      renderAll();
+      renderChat();
+      renderSummaryBadge();
 
-      if (SCRIPT_URL.startsWith('http')) {
-        document.getElementById('syncStatus').textContent = '⏳ 시트에 저장 중...';
+      if (SCRIPT_URL && !SCRIPT_URL.includes('여기에_구글시트_URL_붙여넣기')) {
+        updateStatus('syncing');
         try {
           await fetch(SCRIPT_URL, {
             method: 'POST',
             mode: 'no-cors',
-            headers: { 'Content-Type': 'text/plain' },
-            body: JSON.stringify({ action: 'add', item: parsed })
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action: 'add', item: entry })
           });
-          setTimeout(fetchFromSheet, 1200);
+          updateStatus('connected');
         } catch (err) {
-          document.getElementById('syncStatus').textContent = '⚠️ 저장 실패 (네트워크 확인)';
+          updateStatus('error');
         }
-      } else {
-        document.getElementById('syncStatus').textContent = '● 로컬 전용 (URL 미입력)';
       }
     }
 
     async function deleteItem(id) {
-      if (!confirm('이 기록을 삭제할까요?')) return;
       items = items.filter(it => String(it.id) !== String(id));
-      localStorage.setItem('budget_items', JSON.stringify(items));
-      renderAll();
+      saveLocal();
+      renderChat();
+      renderCalendar();
+      renderSummaryBadge();
 
-      if (SCRIPT_URL.startsWith('http')) {
-        document.getElementById('syncStatus').textContent = '⏳ 시트에서 삭제 중...';
+      if (SCRIPT_URL && !SCRIPT_URL.includes('여기에_구글시트_URL_붙여넣기')) {
         try {
           await fetch(SCRIPT_URL, {
             method: 'POST',
             mode: 'no-cors',
-            headers: { 'Content-Type': 'text/plain' },
+            headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ action: 'delete', id })
           });
-          setTimeout(fetchFromSheet, 1200);
-        } catch (err) {
-          document.getElementById('syncStatus').textContent = '⚠️ 삭제 동기화 실패';
-        }
+        } catch (err) {}
       }
     }
 
     async function fetchFromSheet() {
-      if (!SCRIPT_URL.startsWith('http')) {
-        document.getElementById('syncStatus').textContent = '● 로컬 전용 (URL 미입력)';
+      if (!SCRIPT_URL || SCRIPT_URL.includes('여기에_구글시트_URL_붙여넣기')) {
+        updateStatus('unconfigured');
         return;
       }
+      updateStatus('syncing');
       try {
-        const res = await fetch(SCRIPT_URL);
-        const json = await res.json();
-        if (json.status === 'ok' && Array.isArray(json.items)) {
-          items = json.items.map(it => ({
-            ...it,
-            id: String(it.id),
-            date: normalizeDateStr(it.date),
-            amount: normalizeAmount(it.amount)
+        const res = await fetch(`${SCRIPT_URL}?t=${Date.now()}`);
+        const data = await res.json();
+        const rows = Array.isArray(data) ? data : (data.items || []);
+        if (Array.isArray(rows)) {
+          items = rows.map((r, idx) => ({
+            id: r.id || `row_${idx}_${Date.now()}`,
+            date: normalizeDateStr(r.date),
+            user: r.user || '아내',
+            type: r.type === 'income' ? 'income' : 'expense',
+            category: r.category || '기타지출',
+            payment: r.payment || '',
+            amount: parseFloat(r.amount) || 0,
+            memo: r.memo || ''
           }));
-          localStorage.setItem('budget_items', JSON.stringify(items));
-          renderAll();
-          document.getElementById('syncStatus').textContent = '● 구글 시트 실시간 동기화 완료';
+          saveLocal();
+          renderChat();
+          renderCalendar();
+          renderSummaryBadge();
         }
-      } catch (e) {
-        document.getElementById('syncStatus').textContent = '⚠️ 시트 연결 확인 필요';
+        updateStatus('connected');
+      } catch (err) {
+        updateStatus('error');
       }
     }
 
-    function renderAll() {
-      renderSummary();
-      renderChat();
-      renderCalendar();
-    }
-
-    function renderSummary() {
-      const badge = document.getElementById('todayBadge');
-      const todayStr = toDateStr(new Date());
-      const todayExp = items
-        .filter(it => normalizeDateStr(it.date) === todayStr && it.type === '지출')
-        .reduce((s, it) => s + normalizeAmount(it.amount), 0);
-
-      const ym = `${viewDate.getFullYear()}-${String(viewDate.getMonth() + 1).padStart(2, '0')}`;
-      const monthItems = items.filter(it => normalizeDateStr(it.date).startsWith(ym));
-      const totalExp = monthItems.filter(it => it.type === '지출').reduce((s, it) => s + normalizeAmount(it.amount), 0);
-      const totalCredit = monthItems.filter(it => it.type === '지출' && it.method === '신용카드').reduce((s, it) => s + normalizeAmount(it.amount), 0);
-      const totalLoc = monthItems.filter(it => it.type === 'LOC상환').reduce((s, it) => s + normalizeAmount(it.amount), 0);
-
-      // 오늘 지출이 있으면 오늘 지출을, 없으면 이달 총 지출을 배지에 표시해 $0 멈춤 현상 방지
-      if (todayExp > 0) {
-        badge.textContent = `오늘 -$${Math.round(todayExp)}`;
-      } else if (totalExp > 0) {
-        badge.textContent = `이달 -$${Math.round(totalExp)}`;
+    function updateStatus(state) {
+      const el = document.getElementById('syncStatus');
+      if (state === 'connected') {
+        el.className = 'text-[11px] text-emerald-600 font-medium';
+        el.textContent = '● 구글 시트 연결됨';
+      } else if (state === 'syncing') {
+        el.className = 'text-[11px] text-blue-600 font-medium';
+        el.textContent = '● 동기화 중...';
+      } else if (state === 'error') {
+        el.className = 'text-[11px] text-rose-600 font-medium';
+        el.textContent = '● 동기화 확인 필요';
       } else {
-        badge.textContent = '$0';
+        el.className = 'text-[11px] text-amber-600 font-medium';
+        el.textContent = '● URL 확인 필요';
       }
+    }
 
-      document.getElementById('sumExpense').textContent = `$${totalExp.toFixed(2)}`;
-      document.getElementById('sumCredit').textContent = `$${totalCredit.toFixed(2)}`;
-      document.getElementById('sumLoc').textContent = `$${totalLoc.toFixed(2)}`;
+    function renderSummaryBadge() {
+      const todayStr = toDateStr(new Date());
+      const todayExpense = items
+        .filter(i => i.date === todayStr && i.type === 'expense')
+        .reduce((sum, i) => sum + (Number(i.amount) || 0), 0);
+      document.getElementById('todayBadge').textContent = `$${todayExpense.toFixed(0)}`;
     }
 
     function renderChat() {
       const list = document.getElementById('chatList');
-      const welcome = list.firstElementChild.outerHTML;
-      const html = items.slice(-40).map(it => {
-        const isMine = it.sender === currentUser;
-        const amtColor = it.type === '수입' ? 'text-emerald-600' : (it.type === 'LOC상환' ? 'text-blue-600' : 'text-rose-600');
-        const dStr = normalizeDateStr(it.date);
-        const amt = normalizeAmount(it.amount);
-        return `
-          <div class="flex flex-col ${isMine ? 'items-end' : 'items-start'}">
-            <span class="text-[10px] text-slate-400 mb-0.5 px-1">${it.sender === '아내' ? '👩 아내' : '👨 남편'} · ${dStr}</span>
-            <div class="max-w-[82%] rounded-2xl px-3.5 py-2.5 shadow-sm border ${isMine ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-white text-slate-800 border-slate-200'}">
-              <div class="text-xs">${it.memo}</div>
-              <div class="mt-1.5 pt-1 border-t ${isMine ? 'border-emerald-600' : 'border-slate-100'} flex items-center justify-between gap-2.5 text-[11px] font-bold">
-                <span class="opacity-85">${it.category} · ${it.method}</span>
-                <div class="flex items-center gap-2">
-                  <span class="tabular-nums ${isMine ? 'text-amber-200' : amtColor}">$${amt.toFixed(2)}</span>
-                  <button type="button" onclick="deleteItem('${it.id}')" title="삭제" class="${isMine ? 'text-emerald-200 hover:text-white' : 'text-slate-400 hover:text-rose-500'} text-xs leading-none">✕</button>
-                </div>
-              </div>
+      const welcome = list.firstElementChild;
+      list.innerHTML = '';
+      if (welcome) list.appendChild(welcome);
+
+      items.slice(-50).forEach(item => {
+        const isMine = item.user === currentUser;
+        const isIncome = item.type === 'income';
+        const row = document.createElement('div');
+        row.className = `flex ${isMine ? 'justify-end' : 'justify-start'}`;
+        row.innerHTML = `
+          <div class="max-w-[82%] rounded-2xl px-3.5 py-2.5 shadow-sm border ${
+            isMine ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-white text-slate-800 border-slate-200'
+          }">
+            <div class="flex items-center justify-between gap-3 text-[11px] ${isMine ? 'text-emerald-100' : 'text-slate-400'} mb-1">
+              <span>${item.user === '아내' ? '👩 은정' : '👨 휘건'} · ${item.date}</span>
+              <button type="button" onclick="deleteItem('${item.id}')" class="font-bold px-1 hover:opacity-75">✕</button>
+            </div>
+            <div class="text-xs font-medium break-words">${item.memo}</div>
+            <div class="mt-1 flex items-center justify-between gap-2 text-xs font-bold tabular-nums">
+              <span class="text-[11px] px-2 py-0.5 rounded-full ${
+                isMine ? 'bg-emerald-800/80 text-emerald-100' : 'bg-slate-100 text-slate-600'
+              }">${item.category}${item.payment ? ' · ' + item.payment : ''}</span>
+              <span class="${isIncome ? (isMine ? 'text-emerald-200' : 'text-emerald-600') : ''}">
+                ${isIncome ? '+' : '-'}$${Number(item.amount || 0).toFixed(2)}
+              </span>
             </div>
           </div>
         `;
-      }).join('');
-      list.innerHTML = welcome + html;
+        list.appendChild(row);
+      });
       list.scrollTop = list.scrollHeight;
     }
 
     function changeMonth(delta) {
-      viewDate.setMonth(viewDate.getMonth() + delta);
-      renderAll();
-    }
-
-    function renderCalendar() {
-      const y = viewDate.getFullYear();
-      const m = viewDate.getMonth();
-      document.getElementById('calTitle').textContent = `${y}년 ${m + 1}월`;
-      const firstDay = new Date(y, m, 1).getDay();
-      const lastDate = new Date(y, m + 1, 0).getDate();
-      let cells = '';
-      for (let i = 0; i < firstDay; i++) cells += `<div></div>`;
-      for (let d = 1; d <= lastDate; d++) {
-        const dStr = `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
-        const daySum = items
-          .filter(it => normalizeDateStr(it.date) === dStr && it.type === '지출')
-          .reduce((s, it) => s + normalizeAmount(it.amount), 0);
-        const isSelected = dStr === normalizeDateStr(selectedDate);
-        cells += `
-          <button onclick="selectDay('${dStr}')" class="p-1.5 rounded-xl border text-center transition ${isSelected ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-slate-50 border-slate-100 hover:bg-slate-100'}">
-            <div class="text-xs font-bold">${d}</div>
-            <div class="text-[9px] tabular-nums truncate mt-0.5 ${isSelected ? 'text-amber-200' : 'text-rose-500'}">${daySum > 0 ? '$' + Math.round(daySum) : '-'}</div>
-          </button>
-        `;
-      }
-      document.getElementById('calGrid').innerHTML = cells;
-      renderDayDetail();
-    }
-
-    function selectDay(dStr) {
-      selectedDate = dStr;
+      viewDate = new Date(viewDate.getFullYear(), viewDate.getMonth() + delta, 1);
       renderCalendar();
     }
 
+    function renderCalendar() {
+      const year = viewDate.getFullYear();
+      const month = viewDate.getMonth();
+      document.getElementById('monthTitle').textContent = `${year}년 ${month + 1}월`;
+
+      const prefix = `${year}-${String(month + 1).padStart(2, '0')}`;
+      const monthItems = items.filter(i => i.date.startsWith(prefix));
+      const expTotal = monthItems.filter(i => i.type === 'expense').reduce((s, i) => s + (Number(i.amount) || 0), 0);
+      const incTotal = monthItems.filter(i => i.type === 'income').reduce((s, i) => s + (Number(i.amount) || 0), 0);
+
+      document.getElementById('monthExpense').textContent = `$${expTotal.toFixed(2)}`;
+      document.getElementById('monthIncome').textContent = `$${incTotal.toFixed(2)}`;
+
+      const firstDay = new Date(year, month, 1).getDay();
+      const lastDate = new Date(year, month + 1, 0).getDate();
+      const grid = document.getElementById('calendarGrid');
+      grid.innerHTML = '';
+
+      for (let i = 0; i < firstDay; i++) {
+        grid.appendChild(document.createElement('div'));
+      }
+
+      for (let day = 1; day <= lastDate; day++) {
+        const dStr = `${prefix}-${String(day).padStart(2, '0')}`;
+        const dayExp = monthItems
+          .filter(i => i.date === dStr && i.type === 'expense')
+          .reduce((s, i) => s + (Number(i.amount) || 0), 0);
+        const dayInc = monthItems
+          .filter(i => i.date === dStr && i.type === 'income')
+          .reduce((s, i) => s + (Number(i.amount) || 0), 0);
+
+        const isSelected = selectedDate === dStr;
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        cell.onclick = () => { selectedDate = dStr; renderCalendar(); };
+        cell.className = `min-h-[52px] rounded-xl p-1 flex flex-col items-center justify-between border ${
+          isSelected ? 'border-emerald-700 bg-emerald-50/70' : 'border-slate-100 bg-slate-50/50'
+        }`;
+        cell.innerHTML = `
+          <span class="font-bold tabular-nums ${isSelected ? 'text-emerald-800' : 'text-slate-700'}">${day}</span>
+          <span class="text-[10px] font-bold text-rose-600 tabular-nums">${dayExp > 0 ? `-$${dayExp.toFixed(0)}` : ''}</span>
+          <span class="text-[10px] font-bold text-emerald-600 tabular-nums">${dayInc > 0 ? `+$${dayInc.toFixed(0)}` : ''}</span>
+        `;
+        grid.appendChild(cell);
+      }
+
+      renderDayDetail();
+    }
+
     function renderDayDetail() {
-      const normSel = normalizeDateStr(selectedDate);
-      document.getElementById('selectedDateTitle').textContent = `${normSel} 상세 내역`;
-      const dayItems = items.filter(it => normalizeDateStr(it.date) === normSel);
-      const box = document.getElementById('dayDetailList');
+      document.getElementById('selectedDateTitle').textContent = `${selectedDate} 상세 내역`;
+      const container = document.getElementById('dayDetailList');
+      const dayItems = items.filter(i => i.date === selectedDate);
       if (dayItems.length === 0) {
-        box.innerHTML = `<p class="text-slate-400 text-center py-4">기록된 내역이 없습니다.</p>`;
+        container.innerHTML = '<div class="text-slate-400 py-2">기록된 내역이 없습니다.</div>';
         return;
       }
-      box.innerHTML = dayItems.map(it => `
+      container.innerHTML = dayItems.map(item => `
         <div class="flex items-center justify-between bg-slate-50 rounded-xl px-3 py-2 border border-slate-100">
           <div>
-            <div class="font-bold text-slate-800">${it.memo}</div>
-            <div class="text-[10px] text-slate-400">${it.sender} · ${it.category} · ${it.method}</div>
+            <div class="font-bold text-slate-800">${item.memo}</div>
+            <div class="text-[11px] text-slate-400">${item.user} · ${item.category}${item.payment ? ' · ' + item.payment : ''}</div>
           </div>
           <div class="flex items-center gap-2">
-            <span class="font-bold tabular-nums text-slate-900">$${normalizeAmount(it.amount).toFixed(2)}</span>
-            <button type="button" onclick="deleteItem('${it.id}')" class="text-slate-400 hover:text-rose-500 text-xs">✕</button>
+            <span class="font-bold tabular-nums ${item.type === 'income' ? 'text-emerald-600' : 'text-rose-600'}">
+              ${item.type === 'income' ? '+' : '-'}$${Number(item.amount || 0).toFixed(2)}
+            </span>
+            <button type="button" onclick="deleteItem('${item.id}')" class="text-slate-400 hover:text-rose-600 font-bold">✕</button>
           </div>
         </div>
       `).join('');
     }
 
-    updateUserUI();
-    renderAll();
+    renderUserButtons();
+    renderChat();
+    renderSummaryBadge();
     fetchFromSheet();
-    setInterval(fetchFromSheet, 4000);
   </script>
 </body>
 </html>
