@@ -1,481 +1,457 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2487.7">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px AppleMyungjo; -webkit-text-stroke: #000000}
-    span.s1 {font-kerning: none}
-    span.s2 {font: 12.0px 'Apple Color Emoji'; font-kerning: none}
-    span.s3 {font: 12.0px AppleMyungjo; font-kerning: none}
-    span.s4 {font: 12.0px 'Lucida Grande'; font-kerning: none}
-    span.s5 {font: 12.0px 'Zapf Dingbats'; font-kerning: none}
-    span.s6 {font: 12.0px Times; font-kerning: none}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>🇨🇦 부부 채팅 가계부</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { font-family: 'Noto Sans KR', -apple-system, sans-serif; -webkit-tap-highlight-color: transparent; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
   </style>
 </head>
-<body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
-<p class="p1"><span class="s1">&lt;html lang="ko"&gt;</span></p>
-<p class="p1"><span class="s1">&lt;head&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" /&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;</span><span class="s2">🇨🇦</span><span class="s1"> </span><span class="s3">부부</span><span class="s1"> </span><span class="s3">채팅</span><span class="s1"> </span><span class="s3">가계부</span><span class="s1">&lt;/title&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap" rel="stylesheet" /&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;style&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>* { font-family: 'Noto Sans KR', -apple-system, sans-serif; -webkit-tap-highlight-color: transparent; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.tabular-nums { font-variant-numeric: tabular-nums; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>.no-scrollbar::-webkit-scrollbar { display: none; }</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
-<p class="p1"><span class="s1">&lt;body class="bg-slate-100 text-slate-800 max-w-md mx-auto min-h-screen flex flex-col shadow-xl"&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- </span><span class="s3">상단</span><span class="s1"> </span><span class="s3">헤더</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;header class="bg-white border-b border-slate-200 px-4 py-3 sticky top-0 z-20"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="flex items-center gap-2.5"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="w-9 h-9 rounded-xl bg-emerald-700 flex items-center justify-center text-white text-lg shadow-sm"&gt;</span><span class="s2">🍁</span><span class="s1">&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;h1 class="text-sm font-bold text-slate-900"&gt;</span><span class="s3">부부</span><span class="s1"> </span><span class="s3">채팅</span><span class="s1"> </span><span class="s3">가계부</span><span class="s1">&lt;/h1&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;p id="syncStatus" class="text-[11px] text-amber-600 font-medium"&gt;</span><span class="s4">●</span><span class="s1"> URL </span><span class="s3">확인</span><span class="s1"> </span><span class="s3">필요</span><span class="s1">&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-full"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="setUser('</span><span class="s3">아내</span><span class="s1">')" id="btnWife" class="px-2.5 py-1 rounded-full text-xs font-bold transition"&gt;</span><span class="s2">👩</span><span class="s1"> </span><span class="s3">은정</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="setUser('</span><span class="s3">남편</span><span class="s1">')" id="btnHusband" class="px-2.5 py-1 rounded-full text-xs font-bold transition"&gt;</span><span class="s2">👨</span><span class="s1"> </span><span class="s3">휘건</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- </span><span class="s3">탭</span><span class="s1"> </span><span class="s3">전환</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="grid grid-cols-2 mt-3 border-t border-slate-100 pt-2 text-xs font-bold"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button onclick="switchTab('chat')" id="tabChat" class="py-1.5 text-emerald-700 border-b-2 border-emerald-700"&gt;</span><span class="s2">💬</span><span class="s1"> </span><span class="s3">부부</span><span class="s1"> </span><span class="s3">채팅</span><span class="s1"> </span><span class="s3">입력</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;button onclick="switchTab('calendar')" id="tabCalendar" class="py-1.5 text-slate-400"&gt;</span><span class="s2">📅</span><span class="s1"> </span><span class="s3">달력</span><span class="s1"> &amp; </span><span class="s3">요약</span><span class="s1"> &lt;span id="todayBadge" class="text-rose-500 ml-1 tabular-nums"&gt;$0&lt;/span&gt;&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- </span><span class="s3">채팅</span><span class="s1"> </span><span class="s3">입력</span><span class="s1"> </span><span class="s3">화면</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;main id="viewChat" class="flex-1 flex flex-col justify-between overflow-hidden"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="chatList" class="flex-1 overflow-y-auto p-3.5 space-y-3"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="bg-white border border-slate-200 rounded-2xl p-3.5 text-xs text-slate-600 shadow-sm space-y-1.5"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="font-bold text-slate-800"&gt;</span><span class="s2">🍁</span><span class="s1"> </span><span class="s3">캐나다</span><span class="s1"> </span><span class="s3">부부</span><span class="s1"> </span><span class="s3">공유</span><span class="s1"> </span><span class="s3">가계부에</span><span class="s1"> </span><span class="s3">오신</span><span class="s1"> </span><span class="s3">걸</span><span class="s1"> </span><span class="s3">환영해요</span><span class="s1">!&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p class="leading-relaxed"&gt;</span><span class="s3">날짜와</span><span class="s1"> </span><span class="s3">금액을</span><span class="s1"> </span><span class="s3">함께</span><span class="s1"> </span><span class="s3">적으면</span><span class="s1"> </span><span class="s3">해당</span><span class="s1"> </span><span class="s3">날짜</span><span class="s1"> </span><span class="s3">달력에</span><span class="s1"> </span><span class="s3">자동으로</span><span class="s1"> </span><span class="s3">기록됩니다</span><span class="s1">. </span><span class="s3">말풍선의</span><span class="s1"> </span><span class="s5">✕</span><span class="s1"> </span><span class="s3">버튼으로</span><span class="s1"> </span><span class="s3">바로</span><span class="s1"> </span><span class="s3">삭제할</span><span class="s1"> </span><span class="s3">수</span><span class="s1"> </span><span class="s3">있어요</span><span class="s1">.&lt;/p&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="bg-slate-50 rounded-xl p-2.5 text-[11px] text-slate-500 space-y-1"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div&gt;• "12</span><span class="s3">월</span><span class="s1"> 5</span><span class="s3">일</span><span class="s1"> </span><span class="s3">코스트코</span><span class="s1"> </span><span class="s3">장보기</span><span class="s1"> 145.50</span><span class="s3">불</span><span class="s1"> </span><span class="s3">신용카드</span><span class="s1">"&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div&gt;• "12/3 </span><span class="s3">팀홀튼</span><span class="s1"> </span><span class="s3">커피</span><span class="s1"> 6.80 </span><span class="s3">데빗</span><span class="s1">" (</span><span class="s3">또는</span><span class="s1"> "3</span><span class="s3">일</span><span class="s1"> </span><span class="s3">커피</span><span class="s1"> 6.80")&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div&gt;• "LOC </span><span class="s3">상환</span><span class="s1"> 1000</span><span class="s3">불</span><span class="s1">" / "+</span><span class="s3">수입</span><span class="s1"> 3500</span><span class="s3">불</span><span class="s1"> </span><span class="s3">급여</span><span class="s1">"&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- </span><span class="s3">빠른</span><span class="s1"> </span><span class="s3">추가</span><span class="s1"> </span><span class="s3">태그</span><span class="s1"> &amp; </span><span class="s3">입력창</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="bg-white border-t border-slate-200 p-2.5 sticky bottom-0 space-y-2"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar text-[11px]"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span class="text-slate-400 shrink-0"&gt;</span><span class="s3">빠른추가</span><span class="s1">:&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button type="button" onclick="quickFill('</span><span class="s3">장보기</span><span class="s1"> ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full"&gt;</span><span class="s2">🛒</span><span class="s1"> </span><span class="s3">장보기</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button type="button" onclick="quickFill('</span><span class="s3">커피</span><span class="s1">/</span><span class="s3">외식</span><span class="s1"> ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full"&gt;</span><span class="s2">☕</span><span class="s1"> </span><span class="s3">커피</span><span class="s1">/</span><span class="s3">외식</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button type="button" onclick="quickFill('</span><span class="s3">주유</span><span class="s1">/</span><span class="s3">충전</span><span class="s1"> ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full"&gt;</span><span class="s2">⛽</span><span class="s1"> </span><span class="s3">주유</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button type="button" onclick="quickFill('LOC </span><span class="s3">상환</span><span class="s1"> ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full"&gt;</span><span class="s2">🏦</span><span class="s1"> LOC</span><span class="s3">상환</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button type="button" onclick="appendText(' </span><span class="s3">신용카드</span><span class="s1">')" class="shrink-0 bg-amber-50 text-amber-700 border border-amber-200 px-2.5 py-1 rounded-full"&gt;</span><span class="s2">💳</span><span class="s1"> </span><span class="s3">신용카드</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button type="button" onclick="appendText(' </span><span class="s3">데빗</span><span class="s1">')" class="shrink-0 bg-blue-50 text-blue-700 border border-blue-200 px-2.5 py-1 rounded-full"&gt;</span><span class="s2">💵</span><span class="s1"> </span><span class="s3">데빗</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;form onsubmit="handleSend(event)" class="flex gap-2"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;input id="chatInput" type="text" placeholder="</span><span class="s3">예</span><span class="s1">: </span><span class="s3">코스트코</span><span class="s1"> </span><span class="s3">장보기</span><span class="s1"> 124.50</span><span class="s3">불</span><span class="s1"> </span><span class="s3">신용카드</span><span class="s1">"</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>class="flex-1 bg-slate-100 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" /&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button type="submit" class="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold px-4 py-2.5 rounded-xl active:scale-95 transition"&gt;</span><span class="s3">전송</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/form&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;!-- </span><span class="s3">달력</span><span class="s1"> &amp; </span><span class="s3">요약</span><span class="s1"> </span><span class="s3">화면</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;section id="viewCalendar" class="hidden flex-1 overflow-y-auto p-3.5 space-y-3"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- </span><span class="s3">월간</span><span class="s1"> </span><span class="s3">요약</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="grid grid-cols-3 gap-2 text-center"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="text-[10px] text-slate-400"&gt;</span><span class="s3">이달</span><span class="s1"> </span><span class="s3">총</span><span class="s1"> </span><span class="s3">지출</span><span class="s1">&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="sumExpense" class="text-sm font-bold text-rose-600 tabular-nums mt-0.5"&gt;$0.00&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="text-[10px] text-slate-400"&gt;</span><span class="s3">신용카드</span><span class="s1"> </span><span class="s3">사용</span><span class="s1">&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="sumCredit" class="text-sm font-bold text-amber-600 tabular-nums mt-0.5"&gt;$0.00&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="text-[10px] text-slate-400"&gt;LOC </span><span class="s3">상환</span><span class="s1">&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="sumLoc" class="text-sm font-bold text-emerald-600 tabular-nums mt-0.5"&gt;$0.00&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- </span><span class="s3">달력</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="flex items-center justify-between mb-3"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="changeMonth(-1)" class="px-2.5 py-1 bg-slate-100 rounded-lg text-xs font-bold"&gt;</span><span class="s3">◀</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h2 id="calTitle" class="text-sm font-bold text-slate-800"&gt;2026</span><span class="s3">년</span><span class="s1"> 12</span><span class="s3">월</span><span class="s1">&lt;/h2&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="changeMonth(1)" class="px-2.5 py-1 bg-slate-100 rounded-lg text-xs font-bold"&gt;</span><span class="s4">▶</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="grid grid-cols-7 text-center text-[11px] font-bold text-slate-400 mb-1.5"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="text-rose-500"&gt;</span><span class="s3">일</span><span class="s1">&lt;/div&gt;&lt;div&gt;</span><span class="s3">월</span><span class="s1">&lt;/div&gt;&lt;div&gt;</span><span class="s3">화</span><span class="s1">&lt;/div&gt;&lt;div&gt;</span><span class="s3">수</span><span class="s1">&lt;/div&gt;&lt;div&gt;</span><span class="s3">목</span><span class="s1">&lt;/div&gt;&lt;div&gt;</span><span class="s3">금</span><span class="s1">&lt;/div&gt;&lt;div class="text-blue-500"&gt;</span><span class="s3">토</span><span class="s1">&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div id="calGrid" class="grid grid-cols-7 gap-1 text-center"&gt;&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- </span><span class="s3">선택일</span><span class="s1"> </span><span class="s3">상세</span><span class="s1"> </span><span class="s3">내역</span><span class="s1"> --&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div class="flex items-center justify-between mb-2"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h3 id="selectedDateTitle" class="text-xs font-bold text-slate-700"&gt;</span><span class="s3">상세</span><span class="s1"> </span><span class="s3">내역</span><span class="s1">&lt;/h3&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="fetchFromSheet()" class="text-[11px] text-emerald-700 font-bold"&gt;</span><span class="s2">🔄</span><span class="s1"> </span><span class="s3">새로고침</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>&lt;div id="dayDetailList" class="space-y-2 text-xs"&gt;&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// </span><span class="s4">▼</span><span class="s1"> 1</span><span class="s3">단계에서</span><span class="s1"> </span><span class="s3">복사한</span><span class="s1"> </span><span class="s3">구글</span><span class="s1"> Apps Script </span><span class="s3">웹</span><span class="s1"> </span><span class="s3">앱</span><span class="s1"> URL</span><span class="s3">을</span><span class="s1"> </span><span class="s3">아래</span><span class="s1"> </span><span class="s3">따옴표</span><span class="s1"> </span><span class="s3">안에</span><span class="s1"> </span><span class="s3">붙여넣으세요</span><span class="s1">!</span></p>
-<p class="p3"><span class="s6"><span class="Apple-converted-space">    </span>const SCRIPT_URL = "</span><span class="s1">"https://script.google.com/macros/s/AKfycbyzw7eh64lDeZuPNvGbecFn3L6vx0AXPhLzXDGFfDw5zHAJ-Hdn6rkRJOFnPqr1oI-E7A/exec"</span></p>
-<p class="p1"><span class="s1">";</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>let currentUser = localStorage.getItem('budget_user') || '</span><span class="s3">아내</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>let items = JSON.parse(localStorage.getItem('budget_items') || '[]');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>let viewDate = new Date();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>let selectedDate = toDateStr(new Date());</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function toDateStr(d) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>// </span><span class="s3">시트나</span><span class="s1"> </span><span class="s3">입력에서</span><span class="s1"> </span><span class="s3">온</span><span class="s1"> </span><span class="s3">날짜를</span><span class="s1"> </span><span class="s3">항상</span><span class="s1"> YYYY-MM-DD </span><span class="s3">형식으로</span><span class="s1"> </span><span class="s3">통일</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function normalizeDateStr(val) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!val) return toDateStr(new Date());</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const str = String(val).trim();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const m = str.match(/^(\d{4})[-./](\d{1,2})[-./](\d{1,2})/);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (m) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>return `${m[1]}-${String(Number(m[2])).padStart(2, '0')}-${String(Number(m[3])).padStart(2, '0')}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const d = new Date(str);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!isNaN(d.getTime())) return toDateStr(d);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return str;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function normalizeAmount(val) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const n = parseFloat(String(val ?? 0).replace(/[^0-9.-]/g, ''));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return isNaN(n) ? 0 : n;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function setUser(role) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>currentUser = role;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>localStorage.setItem('budget_user', role);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>updateUserUI();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderChat();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function updateUserUI() {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const w = document.getElementById('btnWife');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const h = document.getElementById('btnHusband');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>w.className = currentUser === '</span><span class="s3">아내</span><span class="s1">'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>? 'px-2.5 py-1 rounded-full text-xs font-bold bg-rose-500 text-white shadow-sm'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>: 'px-2.5 py-1 rounded-full text-xs font-bold text-slate-500';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>h.className = currentUser === '</span><span class="s3">남편</span><span class="s1">'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>? 'px-2.5 py-1 rounded-full text-xs font-bold bg-blue-600 text-white shadow-sm'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>: 'px-2.5 py-1 rounded-full text-xs font-bold text-slate-500';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function switchTab(tab) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('viewChat').classList.toggle('hidden', tab !== 'chat');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('viewCalendar').classList.toggle('hidden', tab !== 'calendar');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('tabChat').className = tab === 'chat'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>? 'py-1.5 text-emerald-700 border-b-2 border-emerald-700'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>: 'py-1.5 text-slate-400';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('tabCalendar').className = tab === 'calendar'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>? 'py-1.5 text-emerald-700 border-b-2 border-emerald-700'</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>: 'py-1.5 text-slate-400';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (tab === 'calendar') renderCalendar();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function quickFill(prefix) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const inp = document.getElementById('chatInput');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>inp.value = prefix;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>inp.focus();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function appendText(suffix) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const inp = document.getElementById('chatInput');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>inp.value = (inp.value.trim() + suffix).trim();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>inp.focus();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function extractDateAndCleanText(rawText) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const now = new Date();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>let targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>let cleanText = rawText;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const ymdMatch = cleanText.match(/(20\d{2})[-./](\d{1,2})[-./](\d{1,2})/);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const mdKorMatch = cleanText.match(/(\d{1,2})\s*</span><span class="s3">월</span><span class="s1">\s*(\d{1,2})\s*</span><span class="s3">일</span><span class="s1">/);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const mdSlashMatch = cleanText.match(/(?:^|\s)(\d{1,2})[/-](\d{1,2})(?=\s|$|[</span><span class="s3">가</span><span class="s1">-</span><span class="s3">힣</span><span class="s1">])/);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const dOnlyMatch = cleanText.match(/(?:^|\s)(\d{1,2})\s*</span><span class="s3">일</span><span class="s1">/);</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (ymdMatch) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>targetDate = new Date(Number(ymdMatch[1]), Number(ymdMatch[2]) - 1, Number(ymdMatch[3]));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>cleanText = cleanText.replace(ymdMatch[0], ' ');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else if (mdKorMatch) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>targetDate = new Date(now.getFullYear(), Number(mdKorMatch[1]) - 1, Number(mdKorMatch[2]));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>cleanText = cleanText.replace(mdKorMatch[0], ' ');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else if (mdSlashMatch) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>targetDate = new Date(now.getFullYear(), Number(mdSlashMatch[1]) - 1, Number(mdSlashMatch[2]));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>cleanText = cleanText.replace(mdSlashMatch[0], ' ');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else if (dOnlyMatch) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>targetDate = new Date(now.getFullYear(), now.getMonth(), Number(dOnlyMatch[1]));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>cleanText = cleanText.replace(dOnlyMatch[0], ' ');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else if (cleanText.includes('</span><span class="s3">그제</span><span class="s1">') || cleanText.includes('</span><span class="s3">그저께</span><span class="s1">')) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>targetDate.setDate(targetDate.getDate() - 2);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>cleanText = cleanText.replace(/</span><span class="s3">그저께</span><span class="s1">|</span><span class="s3">그제</span><span class="s1">/g, ' ');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else if (cleanText.includes('</span><span class="s3">어제</span><span class="s1">')) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>targetDate.setDate(targetDate.getDate() - 1);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>cleanText = cleanText.replace(/</span><span class="s3">어제</span><span class="s1">/g, ' ');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return { dateStr: toDateStr(targetDate), cleanText };</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function parseMessage(text) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const { dateStr, cleanText } = extractDateAndCleanText(text);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const cleaned = cleanText.replace(/,/g, '');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const unitMatch = cleaned.match(/\$?\s*(\d+(\.\d+)?)\s*(?:</span><span class="s3">불</span><span class="s1">|</span><span class="s3">달러</span><span class="s1">|</span><span class="s3">원</span><span class="s1">)/) || cleaned.match(/\$\s*(\d+(\.\d+)?)/);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const fallbackMatch = cleaned.match(/(\d+(\.\d+)?)/);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const numMatch = unitMatch || fallbackMatch;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!numMatch) return null;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const amount = parseFloat(numMatch[1]);</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const isIncome = text.includes('+</span><span class="s3">수입</span><span class="s1">') || text.includes('</span><span class="s3">급여</span><span class="s1">') || text.includes('</span><span class="s3">월급</span><span class="s1">') || text.includes('</span><span class="s3">입금</span><span class="s1">');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const isLoc = /loc|</span><span class="s3">라인오브크레딧</span><span class="s1">|</span><span class="s3">상환</span><span class="s1">/i.test(text);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const type = isIncome ? '</span><span class="s3">수입</span><span class="s1">' : (isLoc ? 'LOC</span><span class="s3">상환</span><span class="s1">' : '</span><span class="s3">지출</span><span class="s1">');</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>let method = '</span><span class="s3">신용카드</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (text.includes('</span><span class="s3">데빗</span><span class="s1">') || text.includes('</span><span class="s3">체크</span><span class="s1">') || text.includes('</span><span class="s3">현금</span><span class="s1">')) method = '</span><span class="s3">데빗</span><span class="s1">/</span><span class="s3">현금</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>else if (isLoc || text.includes('</span><span class="s3">이체</span><span class="s1">')) method = '</span><span class="s3">계좌이체</span><span class="s1">';</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>let category = '</span><span class="s3">기타</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (isIncome) category = '</span><span class="s3">수입</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>else if (isLoc) category = 'LOC </span><span class="s3">상환</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>else if (/</span><span class="s3">코스트코</span><span class="s1">|</span><span class="s3">장보기</span><span class="s1">|</span><span class="s3">월마트</span><span class="s1">|</span><span class="s3">슈퍼스토어</span><span class="s1">|</span><span class="s3">마트</span><span class="s1">|t&amp;t|</span><span class="s3">세이브온</span><span class="s1">/i.test(text)) category = '</span><span class="s3">장보기</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>else if (/</span><span class="s3">커피</span><span class="s1">|</span><span class="s3">팀홀튼</span><span class="s1">|</span><span class="s3">스타벅스</span><span class="s1">|</span><span class="s3">식당</span><span class="s1">|</span><span class="s3">외식</span><span class="s1">|</span><span class="s3">점심</span><span class="s1">|</span><span class="s3">저녁</span><span class="s1">|</span><span class="s3">치킨</span><span class="s1">|</span><span class="s3">피자</span><span class="s1">/i.test(text)) category = '</span><span class="s3">외식</span><span class="s1">/</span><span class="s3">카페</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>else if (/</span><span class="s3">주유</span><span class="s1">|</span><span class="s3">충전</span><span class="s1">|</span><span class="s3">보험</span><span class="s1">|icbc|</span><span class="s3">리스</span><span class="s1">|</span><span class="s3">기름</span><span class="s1">/i.test(text)) category = '</span><span class="s3">차량</span><span class="s1">/</span><span class="s3">보험</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>else if (/</span><span class="s3">모기지</span><span class="s1">|</span><span class="s3">렌트</span><span class="s1">|</span><span class="s3">스트라타</span><span class="s1">|</span><span class="s3">전기</span><span class="s1">|</span><span class="s3">가스</span><span class="s1">|</span><span class="s3">하이드로</span><span class="s1">|</span><span class="s3">인터넷</span><span class="s1">|</span><span class="s3">통신</span><span class="s1">/i.test(text)) category = '</span><span class="s3">주거</span><span class="s1">/</span><span class="s3">고정비</span><span class="s1">';</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>return { id: String(Date.now()), date: dateStr, sender: currentUser, type, category, method, amount, memo: text };</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>async function handleSend(e) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>e.preventDefault();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const input = document.getElementById('chatInput');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const text = input.value.trim();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!text) return;</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const parsed = parseMessage(text);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!parsed) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>alert('</span><span class="s3">금액</span><span class="s1"> </span><span class="s3">숫자를</span><span class="s1"> </span><span class="s3">포함해서</span><span class="s1"> </span><span class="s3">적어주세요</span><span class="s1">! (</span><span class="s3">예</span><span class="s1">: 12</span><span class="s3">월</span><span class="s1"> 5</span><span class="s3">일</span><span class="s1"> </span><span class="s3">코스트코</span><span class="s1"> 85.50</span><span class="s3">불</span><span class="s1"> </span><span class="s3">신용카드</span><span class="s1">)');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>return;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>input.value = '';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>selectedDate = parsed.date;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>items.push(parsed);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>localStorage.setItem('budget_items', JSON.stringify(items));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderAll();</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (SCRIPT_URL.startsWith('http')) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>document.getElementById('syncStatus').textContent = '</span><span class="s2">⏳</span><span class="s1"> </span><span class="s3">시트에</span><span class="s1"> </span><span class="s3">저장</span><span class="s1"> </span><span class="s3">중</span><span class="s1">...';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>try {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>await fetch(SCRIPT_URL, {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>method: 'POST',</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>mode: 'no-cors',</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>headers: { 'Content-Type': 'text/plain' },</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>body: JSON.stringify({ action: 'add', item: parsed })</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>});</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>setTimeout(fetchFromSheet, 1200);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>} catch (err) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>document.getElementById('syncStatus').textContent = '</span><span class="s2">⚠️</span><span class="s1"> </span><span class="s3">저장</span><span class="s1"> </span><span class="s3">실패</span><span class="s1"> (</span><span class="s3">네트워크</span><span class="s1"> </span><span class="s3">확인</span><span class="s1">)';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>document.getElementById('syncStatus').textContent = '</span><span class="s4">●</span><span class="s1"> </span><span class="s3">로컬</span><span class="s1"> </span><span class="s3">전용</span><span class="s1"> (URL </span><span class="s3">미입력</span><span class="s1">)';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>async function deleteItem(id) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!confirm('</span><span class="s3">이</span><span class="s1"> </span><span class="s3">기록을</span><span class="s1"> </span><span class="s3">삭제할까요</span><span class="s1">?')) return;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>items = items.filter(it =&gt; String(it.id) !== String(id));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>localStorage.setItem('budget_items', JSON.stringify(items));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderAll();</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (SCRIPT_URL.startsWith('http')) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>document.getElementById('syncStatus').textContent = '</span><span class="s2">⏳</span><span class="s1"> </span><span class="s3">시트에서</span><span class="s1"> </span><span class="s3">삭제</span><span class="s1"> </span><span class="s3">중</span><span class="s1">...';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>try {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>await fetch(SCRIPT_URL, {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>method: 'POST',</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>mode: 'no-cors',</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>headers: { 'Content-Type': 'text/plain' },</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>body: JSON.stringify({ action: 'delete', id })</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>});</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>setTimeout(fetchFromSheet, 1200);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>} catch (err) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>document.getElementById('syncStatus').textContent = '</span><span class="s2">⚠️</span><span class="s1"> </span><span class="s3">삭제</span><span class="s1"> </span><span class="s3">동기화</span><span class="s1"> </span><span class="s3">실패</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>async function fetchFromSheet() {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (!SCRIPT_URL.startsWith('http')) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>document.getElementById('syncStatus').textContent = '</span><span class="s4">●</span><span class="s1"> </span><span class="s3">로컬</span><span class="s1"> </span><span class="s3">전용</span><span class="s1"> (URL </span><span class="s3">미입력</span><span class="s1">)';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>return;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>try {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const res = await fetch(SCRIPT_URL);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const json = await res.json();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>if (json.status === 'ok' &amp;&amp; Array.isArray(json.items)) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>items = json.items.map(it =&gt; ({</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>...it,</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>id: String(it.id),</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>date: normalizeDateStr(it.date),</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>amount: normalizeAmount(it.amount)</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>}));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>localStorage.setItem('budget_items', JSON.stringify(items));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>renderAll();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>document.getElementById('syncStatus').textContent = '</span><span class="s4">●</span><span class="s1"> </span><span class="s3">구글</span><span class="s1"> </span><span class="s3">시트</span><span class="s1"> </span><span class="s3">실시간</span><span class="s1"> </span><span class="s3">동기화</span><span class="s1"> </span><span class="s3">완료</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} catch (e) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>document.getElementById('syncStatus').textContent = '</span><span class="s2">⚠️</span><span class="s1"> </span><span class="s3">시트</span><span class="s1"> </span><span class="s3">연결</span><span class="s1"> </span><span class="s3">확인</span><span class="s1"> </span><span class="s3">필요</span><span class="s1">';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderAll() {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderSummary();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderChat();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderCalendar();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderSummary() {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const badge = document.getElementById('todayBadge');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const todayStr = toDateStr(new Date());</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const todayExp = items</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.filter(it =&gt; normalizeDateStr(it.date) === todayStr &amp;&amp; it.type === '</span><span class="s3">지출</span><span class="s1">')</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.reduce((s, it) =&gt; s + normalizeAmount(it.amount), 0);</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const ym = `${viewDate.getFullYear()}-${String(viewDate.getMonth() + 1).padStart(2, '0')}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const monthItems = items.filter(it =&gt; normalizeDateStr(it.date).startsWith(ym));</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const totalExp = monthItems.filter(it =&gt; it.type === '</span><span class="s3">지출</span><span class="s1">').reduce((s, it) =&gt; s + normalizeAmount(it.amount), 0);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const totalCredit = monthItems.filter(it =&gt; it.type === '</span><span class="s3">지출</span><span class="s1">' &amp;&amp; it.method === '</span><span class="s3">신용카드</span><span class="s1">').reduce((s, it) =&gt; s + normalizeAmount(it.amount), 0);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const totalLoc = monthItems.filter(it =&gt; it.type === 'LOC</span><span class="s3">상환</span><span class="s1">').reduce((s, it) =&gt; s + normalizeAmount(it.amount), 0);</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p4"><span class="s6"><span class="Apple-converted-space">      </span>// </span><span class="s1">오늘</span><span class="s6"> </span><span class="s1">지출이</span><span class="s6"> </span><span class="s1">있으면</span><span class="s6"> </span><span class="s1">오늘</span><span class="s6"> </span><span class="s1">지출을</span><span class="s6">, </span><span class="s1">없으면</span><span class="s6"> </span><span class="s1">이달</span><span class="s6"> </span><span class="s1">총</span><span class="s6"> </span><span class="s1">지출을</span><span class="s6"> </span><span class="s1">배지에</span><span class="s6"> </span><span class="s1">표시해</span><span class="s6"> $0 </span><span class="s1">멈춤</span><span class="s6"> </span><span class="s1">현상</span><span class="s6"> </span><span class="s1">방지</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (todayExp &gt; 0) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>badge.textContent = `</span><span class="s3">오늘</span><span class="s1"> -$${Math.round(todayExp)}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else if (totalExp &gt; 0) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>badge.textContent = `</span><span class="s3">이달</span><span class="s1"> -$${Math.round(totalExp)}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>} else {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>badge.textContent = '$0';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('sumExpense').textContent = `$${totalExp.toFixed(2)}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('sumCredit').textContent = `$${totalCredit.toFixed(2)}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('sumLoc').textContent = `$${totalLoc.toFixed(2)}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderChat() {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const list = document.getElementById('chatList');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const welcome = list.firstElementChild.outerHTML;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const html = items.slice(-40).map(it =&gt; {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const isMine = it.sender === currentUser;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const amtColor = it.type === '</span><span class="s3">수입</span><span class="s1">' ? 'text-emerald-600' : (it.type === 'LOC</span><span class="s3">상환</span><span class="s1">' ? 'text-blue-600' : 'text-rose-600');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const dStr = normalizeDateStr(it.date);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const amt = normalizeAmount(it.amount);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>return `</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="flex flex-col ${isMine ? 'items-end' : 'items-start'}"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="text-[10px] text-slate-400 mb-0.5 px-1"&gt;${it.sender === '</span><span class="s3">아내</span><span class="s1">' ? '</span><span class="s2">👩</span><span class="s1"> </span><span class="s3">아내</span><span class="s1">' : '</span><span class="s2">👨</span><span class="s1"> </span><span class="s3">남편</span><span class="s1">'} · ${dStr}&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="max-w-[82%] rounded-2xl px-3.5 py-2.5 shadow-sm border ${isMine ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-white text-slate-800 border-slate-200'}"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div class="text-xs"&gt;${it.memo}&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;div class="mt-1.5 pt-1 border-t ${isMine ? 'border-emerald-600' : 'border-slate-100'} flex items-center justify-between gap-2.5 text-[11px] font-bold"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span class="opacity-85"&gt;${it.category} · ${it.method}&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex items-center gap-2"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;span class="tabular-nums ${isMine ? 'text-amber-200' : amtColor}"&gt;$${amt.toFixed(2)}&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                  </span>&lt;button type="button" onclick="deleteItem('${it.id}')" title="</span><span class="s3">삭제</span><span class="s1">" class="${isMine ? 'text-emerald-200 hover:text-white' : 'text-slate-400 hover:text-rose-500'} text-xs leading-none"&gt;</span><span class="s5">✕</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}).join('');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>list.innerHTML = welcome + html;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>list.scrollTop = list.scrollHeight;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function changeMonth(delta) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>viewDate.setMonth(viewDate.getMonth() + delta);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderAll();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderCalendar() {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const y = viewDate.getFullYear();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const m = viewDate.getMonth();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('calTitle').textContent = `${y}</span><span class="s3">년</span><span class="s1"> ${m + 1}</span><span class="s3">월</span><span class="s1">`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const firstDay = new Date(y, m, 1).getDay();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const lastDate = new Date(y, m + 1, 0).getDate();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>let cells = '';</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; firstDay; i++) cells += `&lt;div&gt;&lt;/div&gt;`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>for (let d = 1; d &lt;= lastDate; d++) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const dStr = `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const daySum = items</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>.filter(it =&gt; normalizeDateStr(it.date) === dStr &amp;&amp; it.type === '</span><span class="s3">지출</span><span class="s1">')</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>.reduce((s, it) =&gt; s + normalizeAmount(it.amount), 0);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const isSelected = dStr === normalizeDateStr(selectedDate);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>cells += `</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;button onclick="selectDay('${dStr}')" class="p-1.5 rounded-xl border text-center transition ${isSelected ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-slate-50 border-slate-100 hover:bg-slate-100'}"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="text-xs font-bold"&gt;${d}&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="text-[9px] tabular-nums truncate mt-0.5 ${isSelected ? 'text-amber-200' : 'text-rose-500'}"&gt;${daySum &gt; 0 ? '$' + Math.round(daySum) : '-'}&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('calGrid').innerHTML = cells;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderDayDetail();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function selectDay(dStr) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>selectedDate = dStr;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>renderCalendar();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>function renderDayDetail() {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const normSel = normalizeDateStr(selectedDate);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>document.getElementById('selectedDateTitle').textContent = `${normSel} </span><span class="s3">상세</span><span class="s1"> </span><span class="s3">내역</span><span class="s1">`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const dayItems = items.filter(it =&gt; normalizeDateStr(it.date) === normSel);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>const box = document.getElementById('dayDetailList');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>if (dayItems.length === 0) {</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>box.innerHTML = `&lt;p class="text-slate-400 text-center py-4"&gt;</span><span class="s3">기록된</span><span class="s1"> </span><span class="s3">내역이</span><span class="s1"> </span><span class="s3">없습니다</span><span class="s1">.&lt;/p&gt;`;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>return;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>}</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>box.innerHTML = dayItems.map(it =&gt; `</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-center justify-between bg-slate-50 rounded-xl px-3 py-2 border border-slate-100"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="font-bold text-slate-800"&gt;${it.memo}&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="text-[10px] text-slate-400"&gt;${it.sender} · ${it.category} · ${it.method}&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;div class="flex items-center gap-2"&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="font-bold tabular-nums text-slate-900"&gt;$${normalizeAmount(it.amount).toFixed(2)}&lt;/span&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button type="button" onclick="deleteItem('${it.id}')" class="text-slate-400 hover:text-rose-500 text-xs"&gt;</span><span class="s5">✕</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">      </span>`).join('');</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>}</span></p>
-<p class="p2"><span class="s1"></span><br></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>updateUserUI();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>renderAll();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>fetchFromSheet();</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>setInterval(fetchFromSheet, 4000);</span></p>
-<p class="p1"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
-<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+<body class="bg-slate-100 text-slate-800 max-w-md mx-auto min-h-screen flex flex-col shadow-xl">
+
+  <!-- 상단 헤더 -->
+  <header class="bg-white border-b border-slate-200 px-4 py-3 sticky top-0 z-20">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-emerald-700 flex items-center justify-center text-white text-lg shadow-sm">🍁</div>
+        <div>
+          <h1 class="text-sm font-bold text-slate-900">부부 채팅 가계부</h1>
+          <p id="syncStatus" class="text-[11px] text-amber-600 font-medium">● URL 확인 필요</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-full">
+        <button onclick="setUser('아내')" id="btnWife" class="px-2.5 py-1 rounded-full text-xs font-bold transition">👩 은정</button>
+        <button onclick="setUser('남편')" id="btnHusband" class="px-2.5 py-1 rounded-full text-xs font-bold transition">👨 휘건</button>
+      </div>
+    </div>
+
+    <!-- 탭 전환 -->
+    <div class="grid grid-cols-2 mt-3 border-t border-slate-100 pt-2 text-xs font-bold">
+      <button onclick="switchTab('chat')" id="tabChat" class="py-1.5 text-emerald-700 border-b-2 border-emerald-700">💬 부부 채팅 입력</button>
+      <button onclick="switchTab('calendar')" id="tabCalendar" class="py-1.5 text-slate-400">📅 달력 & 요약 <span id="todayBadge" class="text-rose-500 ml-1 tabular-nums">$0</span></button>
+    </div>
+  </header>
+
+  <!-- 채팅 입력 화면 -->
+  <main id="viewChat" class="flex-1 flex flex-col justify-between overflow-hidden">
+    <div id="chatList" class="flex-1 overflow-y-auto p-3.5 space-y-3">
+      <div class="bg-white border border-slate-200 rounded-2xl p-3.5 text-xs text-slate-600 shadow-sm space-y-1.5">
+        <div class="font-bold text-slate-800">🍁 캐나다 부부 공유 가계부에 오신 걸 환영해요!</div>
+        <p class="leading-relaxed">날짜와 금액을 함께 적으면 해당 날짜 달력에 자동으로 기록됩니다. 말풍선의 ✕ 버튼으로 바로 삭제할 수 있어요.</p>
+        <div class="bg-slate-50 rounded-xl p-2.5 text-[11px] text-slate-500 space-y-1">
+          <div>• "12월 5일 코스트코 장보기 145.50불 신용카드"</div>
+          <div>• "12/3 팀홀튼 커피 6.80 데빗" (또는 "3일 커피 6.80")</div>
+          <div>• "LOC 상환 1000불" / "+수입 3500불 급여"</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 빠른 추가 태그 & 입력창 -->
+    <div class="bg-white border-t border-slate-200 p-2.5 sticky bottom-0 space-y-2">
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar text-[11px]">
+        <span class="text-slate-400 shrink-0">빠른추가:</span>
+        <button type="button" onclick="quickFill('장보기 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">🛒 장보기</button>
+        <button type="button" onclick="quickFill('커피/외식 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">☕ 커피/외식</button>
+        <button type="button" onclick="quickFill('주유/충전 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">⛽ 주유</button>
+        <button type="button" onclick="quickFill('LOC 상환 ')" class="shrink-0 bg-slate-100 hover:bg-slate-200 px-2.5 py-1 rounded-full">🏦 LOC상환</button>
+        <button type="button" onclick="appendText(' 신용카드')" class="shrink-0 bg-amber-50 text-amber-700 border border-amber-200 px-2.5 py-1 rounded-full">💳 신용카드</button>
+        <button type="button" onclick="appendText(' 데빗')" class="shrink-0 bg-blue-50 text-blue-700 border border-blue-200 px-2.5 py-1 rounded-full">💵 데빗</button>
+      </div>
+      <form onsubmit="handleSend(event)" class="flex gap-2">
+        <input id="chatInput" type="text" placeholder="예: 코스트코 장보기 124.50불 신용카드"
+          class="flex-1 bg-slate-100 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        <button type="submit" class="bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold px-4 py-2.5 rounded-xl active:scale-95 transition">전송</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- 달력 & 요약 화면 -->
+  <section id="viewCalendar" class="hidden flex-1 overflow-y-auto p-3.5 space-y-3">
+    <!-- 월간 요약 -->
+    <div class="grid grid-cols-3 gap-2 text-center">
+      <div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm">
+        <div class="text-[10px] text-slate-400">이달 총 지출</div>
+        <div id="sumExpense" class="text-sm font-bold text-rose-600 tabular-nums mt-0.5">$0.00</div>
+      </div>
+      <div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm">
+        <div class="text-[10px] text-slate-400">신용카드 사용</div>
+        <div id="sumCredit" class="text-sm font-bold text-amber-600 tabular-nums mt-0.5">$0.00</div>
+      </div>
+      <div class="bg-white rounded-2xl p-2.5 border border-slate-200 shadow-sm">
+        <div class="text-[10px] text-slate-400">LOC 상환</div>
+        <div id="sumLoc" class="text-sm font-bold text-emerald-600 tabular-nums mt-0.5">$0.00</div>
+      </div>
+    </div>
+
+    <!-- 달력 -->
+    <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
+      <div class="flex items-center justify-between mb-3">
+        <button onclick="changeMonth(-1)" class="px-2.5 py-1 bg-slate-100 rounded-lg text-xs font-bold">◀</button>
+        <h2 id="calTitle" class="text-sm font-bold text-slate-800">2026년 12월</h2>
+        <button onclick="changeMonth(1)" class="px-2.5 py-1 bg-slate-100 rounded-lg text-xs font-bold">▶</button>
+      </div>
+      <div class="grid grid-cols-7 text-center text-[11px] font-bold text-slate-400 mb-1.5">
+        <div class="text-rose-500">일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div class="text-blue-500">토</div>
+      </div>
+      <div id="calGrid" class="grid grid-cols-7 gap-1 text-center"></div>
+    </div>
+
+    <!-- 선택일 상세 내역 -->
+    <div class="bg-white rounded-2xl p-3.5 border border-slate-200 shadow-sm">
+      <div class="flex items-center justify-between mb-2">
+        <h3 id="selectedDateTitle" class="text-xs font-bold text-slate-700">상세 내역</h3>
+        <button onclick="fetchFromSheet()" class="text-[11px] text-emerald-700 font-bold">🔄 새로고침</button>
+      </div>
+      <div id="dayDetailList" class="space-y-2 text-xs"></div>
+    </div>
+  </section>
+
+  <script>
+    // ▼ 1단계에서 복사한 구글 Apps Script 웹 앱 URL을 아래 따옴표 안에 붙여넣으세요!
+    const SCRIPT_URL = ""https://script.google.com/macros/s/AKfycbyzw7eh64lDeZuPNvGbecFn3L6vx0AXPhLzXDGFfDw5zHAJ-Hdn6rkRJOFnPqr1oI-E7A/exec"
+";
+
+    let currentUser = localStorage.getItem('budget_user') || '아내';
+    let items = JSON.parse(localStorage.getItem('budget_items') || '[]');
+    let viewDate = new Date();
+    let selectedDate = toDateStr(new Date());
+
+    function toDateStr(d) {
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    // 시트나 입력에서 온 날짜를 항상 YYYY-MM-DD 형식으로 통일
+    function normalizeDateStr(val) {
+      if (!val) return toDateStr(new Date());
+      const str = String(val).trim();
+      const m = str.match(/^(\d{4})[-./](\d{1,2})[-./](\d{1,2})/);
+      if (m) {
+        return `${m[1]}-${String(Number(m[2])).padStart(2, '0')}-${String(Number(m[3])).padStart(2, '0')}`;
+      }
+      const d = new Date(str);
+      if (!isNaN(d.getTime())) return toDateStr(d);
+      return str;
+    }
+
+    function normalizeAmount(val) {
+      const n = parseFloat(String(val ?? 0).replace(/[^0-9.-]/g, ''));
+      return isNaN(n) ? 0 : n;
+    }
+
+    function setUser(role) {
+      currentUser = role;
+      localStorage.setItem('budget_user', role);
+      updateUserUI();
+      renderChat();
+    }
+
+    function updateUserUI() {
+      const w = document.getElementById('btnWife');
+      const h = document.getElementById('btnHusband');
+      w.className = currentUser === '아내'
+        ? 'px-2.5 py-1 rounded-full text-xs font-bold bg-rose-500 text-white shadow-sm'
+        : 'px-2.5 py-1 rounded-full text-xs font-bold text-slate-500';
+      h.className = currentUser === '남편'
+        ? 'px-2.5 py-1 rounded-full text-xs font-bold bg-blue-600 text-white shadow-sm'
+        : 'px-2.5 py-1 rounded-full text-xs font-bold text-slate-500';
+    }
+
+    function switchTab(tab) {
+      document.getElementById('viewChat').classList.toggle('hidden', tab !== 'chat');
+      document.getElementById('viewCalendar').classList.toggle('hidden', tab !== 'calendar');
+      document.getElementById('tabChat').className = tab === 'chat'
+        ? 'py-1.5 text-emerald-700 border-b-2 border-emerald-700'
+        : 'py-1.5 text-slate-400';
+      document.getElementById('tabCalendar').className = tab === 'calendar'
+        ? 'py-1.5 text-emerald-700 border-b-2 border-emerald-700'
+        : 'py-1.5 text-slate-400';
+      if (tab === 'calendar') renderCalendar();
+    }
+
+    function quickFill(prefix) {
+      const inp = document.getElementById('chatInput');
+      inp.value = prefix;
+      inp.focus();
+    }
+
+    function appendText(suffix) {
+      const inp = document.getElementById('chatInput');
+      inp.value = (inp.value.trim() + suffix).trim();
+      inp.focus();
+    }
+
+    function extractDateAndCleanText(rawText) {
+      const now = new Date();
+      let targetDate = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      let cleanText = rawText;
+
+      const ymdMatch = cleanText.match(/(20\d{2})[-./](\d{1,2})[-./](\d{1,2})/);
+      const mdKorMatch = cleanText.match(/(\d{1,2})\s*월\s*(\d{1,2})\s*일/);
+      const mdSlashMatch = cleanText.match(/(?:^|\s)(\d{1,2})[/-](\d{1,2})(?=\s|$|[가-힣])/);
+      const dOnlyMatch = cleanText.match(/(?:^|\s)(\d{1,2})\s*일/);
+
+      if (ymdMatch) {
+        targetDate = new Date(Number(ymdMatch[1]), Number(ymdMatch[2]) - 1, Number(ymdMatch[3]));
+        cleanText = cleanText.replace(ymdMatch[0], ' ');
+      } else if (mdKorMatch) {
+        targetDate = new Date(now.getFullYear(), Number(mdKorMatch[1]) - 1, Number(mdKorMatch[2]));
+        cleanText = cleanText.replace(mdKorMatch[0], ' ');
+      } else if (mdSlashMatch) {
+        targetDate = new Date(now.getFullYear(), Number(mdSlashMatch[1]) - 1, Number(mdSlashMatch[2]));
+        cleanText = cleanText.replace(mdSlashMatch[0], ' ');
+      } else if (dOnlyMatch) {
+        targetDate = new Date(now.getFullYear(), now.getMonth(), Number(dOnlyMatch[1]));
+        cleanText = cleanText.replace(dOnlyMatch[0], ' ');
+      } else if (cleanText.includes('그제') || cleanText.includes('그저께')) {
+        targetDate.setDate(targetDate.getDate() - 2);
+        cleanText = cleanText.replace(/그저께|그제/g, ' ');
+      } else if (cleanText.includes('어제')) {
+        targetDate.setDate(targetDate.getDate() - 1);
+        cleanText = cleanText.replace(/어제/g, ' ');
+      }
+
+      return { dateStr: toDateStr(targetDate), cleanText };
+    }
+
+    function parseMessage(text) {
+      const { dateStr, cleanText } = extractDateAndCleanText(text);
+      const cleaned = cleanText.replace(/,/g, '');
+      const unitMatch = cleaned.match(/\$?\s*(\d+(\.\d+)?)\s*(?:불|달러|원)/) || cleaned.match(/\$\s*(\d+(\.\d+)?)/);
+      const fallbackMatch = cleaned.match(/(\d+(\.\d+)?)/);
+      const numMatch = unitMatch || fallbackMatch;
+
+      if (!numMatch) return null;
+      const amount = parseFloat(numMatch[1]);
+
+      const isIncome = text.includes('+수입') || text.includes('급여') || text.includes('월급') || text.includes('입금');
+      const isLoc = /loc|라인오브크레딧|상환/i.test(text);
+      const type = isIncome ? '수입' : (isLoc ? 'LOC상환' : '지출');
+
+      let method = '신용카드';
+      if (text.includes('데빗') || text.includes('체크') || text.includes('현금')) method = '데빗/현금';
+      else if (isLoc || text.includes('이체')) method = '계좌이체';
+
+      let category = '기타';
+      if (isIncome) category = '수입';
+      else if (isLoc) category = 'LOC 상환';
+      else if (/코스트코|장보기|월마트|슈퍼스토어|마트|t&t|세이브온/i.test(text)) category = '장보기';
+      else if (/커피|팀홀튼|스타벅스|식당|외식|점심|저녁|치킨|피자/i.test(text)) category = '외식/카페';
+      else if (/주유|충전|보험|icbc|리스|기름/i.test(text)) category = '차량/보험';
+      else if (/모기지|렌트|스트라타|전기|가스|하이드로|인터넷|통신/i.test(text)) category = '주거/고정비';
+
+      return { id: String(Date.now()), date: dateStr, sender: currentUser, type, category, method, amount, memo: text };
+    }
+
+    async function handleSend(e) {
+      e.preventDefault();
+      const input = document.getElementById('chatInput');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const parsed = parseMessage(text);
+      if (!parsed) {
+        alert('금액 숫자를 포함해서 적어주세요! (예: 12월 5일 코스트코 85.50불 신용카드)');
+        return;
+      }
+
+      input.value = '';
+      selectedDate = parsed.date;
+      items.push(parsed);
+      localStorage.setItem('budget_items', JSON.stringify(items));
+      renderAll();
+
+      if (SCRIPT_URL.startsWith('http')) {
+        document.getElementById('syncStatus').textContent = '⏳ 시트에 저장 중...';
+        try {
+          await fetch(SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain' },
+            body: JSON.stringify({ action: 'add', item: parsed })
+          });
+          setTimeout(fetchFromSheet, 1200);
+        } catch (err) {
+          document.getElementById('syncStatus').textContent = '⚠️ 저장 실패 (네트워크 확인)';
+        }
+      } else {
+        document.getElementById('syncStatus').textContent = '● 로컬 전용 (URL 미입력)';
+      }
+    }
+
+    async function deleteItem(id) {
+      if (!confirm('이 기록을 삭제할까요?')) return;
+      items = items.filter(it => String(it.id) !== String(id));
+      localStorage.setItem('budget_items', JSON.stringify(items));
+      renderAll();
+
+      if (SCRIPT_URL.startsWith('http')) {
+        document.getElementById('syncStatus').textContent = '⏳ 시트에서 삭제 중...';
+        try {
+          await fetch(SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain' },
+            body: JSON.stringify({ action: 'delete', id })
+          });
+          setTimeout(fetchFromSheet, 1200);
+        } catch (err) {
+          document.getElementById('syncStatus').textContent = '⚠️ 삭제 동기화 실패';
+        }
+      }
+    }
+
+    async function fetchFromSheet() {
+      if (!SCRIPT_URL.startsWith('http')) {
+        document.getElementById('syncStatus').textContent = '● 로컬 전용 (URL 미입력)';
+        return;
+      }
+      try {
+        const res = await fetch(SCRIPT_URL);
+        const json = await res.json();
+        if (json.status === 'ok' && Array.isArray(json.items)) {
+          items = json.items.map(it => ({
+            ...it,
+            id: String(it.id),
+            date: normalizeDateStr(it.date),
+            amount: normalizeAmount(it.amount)
+          }));
+          localStorage.setItem('budget_items', JSON.stringify(items));
+          renderAll();
+          document.getElementById('syncStatus').textContent = '● 구글 시트 실시간 동기화 완료';
+        }
+      } catch (e) {
+        document.getElementById('syncStatus').textContent = '⚠️ 시트 연결 확인 필요';
+      }
+    }
+
+    function renderAll() {
+      renderSummary();
+      renderChat();
+      renderCalendar();
+    }
+
+    function renderSummary() {
+      const badge = document.getElementById('todayBadge');
+      const todayStr = toDateStr(new Date());
+      const todayExp = items
+        .filter(it => normalizeDateStr(it.date) === todayStr && it.type === '지출')
+        .reduce((s, it) => s + normalizeAmount(it.amount), 0);
+
+      const ym = `${viewDate.getFullYear()}-${String(viewDate.getMonth() + 1).padStart(2, '0')}`;
+      const monthItems = items.filter(it => normalizeDateStr(it.date).startsWith(ym));
+      const totalExp = monthItems.filter(it => it.type === '지출').reduce((s, it) => s + normalizeAmount(it.amount), 0);
+      const totalCredit = monthItems.filter(it => it.type === '지출' && it.method === '신용카드').reduce((s, it) => s + normalizeAmount(it.amount), 0);
+      const totalLoc = monthItems.filter(it => it.type === 'LOC상환').reduce((s, it) => s + normalizeAmount(it.amount), 0);
+
+      // 오늘 지출이 있으면 오늘 지출을, 없으면 이달 총 지출을 배지에 표시해 $0 멈춤 현상 방지
+      if (todayExp > 0) {
+        badge.textContent = `오늘 -$${Math.round(todayExp)}`;
+      } else if (totalExp > 0) {
+        badge.textContent = `이달 -$${Math.round(totalExp)}`;
+      } else {
+        badge.textContent = '$0';
+      }
+
+      document.getElementById('sumExpense').textContent = `$${totalExp.toFixed(2)}`;
+      document.getElementById('sumCredit').textContent = `$${totalCredit.toFixed(2)}`;
+      document.getElementById('sumLoc').textContent = `$${totalLoc.toFixed(2)}`;
+    }
+
+    function renderChat() {
+      const list = document.getElementById('chatList');
+      const welcome = list.firstElementChild.outerHTML;
+      const html = items.slice(-40).map(it => {
+        const isMine = it.sender === currentUser;
+        const amtColor = it.type === '수입' ? 'text-emerald-600' : (it.type === 'LOC상환' ? 'text-blue-600' : 'text-rose-600');
+        const dStr = normalizeDateStr(it.date);
+        const amt = normalizeAmount(it.amount);
+        return `
+          <div class="flex flex-col ${isMine ? 'items-end' : 'items-start'}">
+            <span class="text-[10px] text-slate-400 mb-0.5 px-1">${it.sender === '아내' ? '👩 아내' : '👨 남편'} · ${dStr}</span>
+            <div class="max-w-[82%] rounded-2xl px-3.5 py-2.5 shadow-sm border ${isMine ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-white text-slate-800 border-slate-200'}">
+              <div class="text-xs">${it.memo}</div>
+              <div class="mt-1.5 pt-1 border-t ${isMine ? 'border-emerald-600' : 'border-slate-100'} flex items-center justify-between gap-2.5 text-[11px] font-bold">
+                <span class="opacity-85">${it.category} · ${it.method}</span>
+                <div class="flex items-center gap-2">
+                  <span class="tabular-nums ${isMine ? 'text-amber-200' : amtColor}">$${amt.toFixed(2)}</span>
+                  <button type="button" onclick="deleteItem('${it.id}')" title="삭제" class="${isMine ? 'text-emerald-200 hover:text-white' : 'text-slate-400 hover:text-rose-500'} text-xs leading-none">✕</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      list.innerHTML = welcome + html;
+      list.scrollTop = list.scrollHeight;
+    }
+
+    function changeMonth(delta) {
+      viewDate.setMonth(viewDate.getMonth() + delta);
+      renderAll();
+    }
+
+    function renderCalendar() {
+      const y = viewDate.getFullYear();
+      const m = viewDate.getMonth();
+      document.getElementById('calTitle').textContent = `${y}년 ${m + 1}월`;
+      const firstDay = new Date(y, m, 1).getDay();
+      const lastDate = new Date(y, m + 1, 0).getDate();
+      let cells = '';
+      for (let i = 0; i < firstDay; i++) cells += `<div></div>`;
+      for (let d = 1; d <= lastDate; d++) {
+        const dStr = `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+        const daySum = items
+          .filter(it => normalizeDateStr(it.date) === dStr && it.type === '지출')
+          .reduce((s, it) => s + normalizeAmount(it.amount), 0);
+        const isSelected = dStr === normalizeDateStr(selectedDate);
+        cells += `
+          <button onclick="selectDay('${dStr}')" class="p-1.5 rounded-xl border text-center transition ${isSelected ? 'bg-emerald-700 text-white border-emerald-700' : 'bg-slate-50 border-slate-100 hover:bg-slate-100'}">
+            <div class="text-xs font-bold">${d}</div>
+            <div class="text-[9px] tabular-nums truncate mt-0.5 ${isSelected ? 'text-amber-200' : 'text-rose-500'}">${daySum > 0 ? '$' + Math.round(daySum) : '-'}</div>
+          </button>
+        `;
+      }
+      document.getElementById('calGrid').innerHTML = cells;
+      renderDayDetail();
+    }
+
+    function selectDay(dStr) {
+      selectedDate = dStr;
+      renderCalendar();
+    }
+
+    function renderDayDetail() {
+      const normSel = normalizeDateStr(selectedDate);
+      document.getElementById('selectedDateTitle').textContent = `${normSel} 상세 내역`;
+      const dayItems = items.filter(it => normalizeDateStr(it.date) === normSel);
+      const box = document.getElementById('dayDetailList');
+      if (dayItems.length === 0) {
+        box.innerHTML = `<p class="text-slate-400 text-center py-4">기록된 내역이 없습니다.</p>`;
+        return;
+      }
+      box.innerHTML = dayItems.map(it => `
+        <div class="flex items-center justify-between bg-slate-50 rounded-xl px-3 py-2 border border-slate-100">
+          <div>
+            <div class="font-bold text-slate-800">${it.memo}</div>
+            <div class="text-[10px] text-slate-400">${it.sender} · ${it.category} · ${it.method}</div>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="font-bold tabular-nums text-slate-900">$${normalizeAmount(it.amount).toFixed(2)}</span>
+            <button type="button" onclick="deleteItem('${it.id}')" class="text-slate-400 hover:text-rose-500 text-xs">✕</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    updateUserUI();
+    renderAll();
+    fetchFromSheet();
+    setInterval(fetchFromSheet, 4000);
+  </script>
 </body>
 </html>
